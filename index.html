@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bup</title>
+    <style>
+        body {
+            margin: 0;
+            background: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            color: white;
+            font-family: Arial;
+        }
+        img {
+            width: 300px;
+            cursor: pointer;
+            user-select: none;
+        }
+        #text {
+            margin-top: 15px;
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<img src="bup.jpeg" onclick="playBup()">
+
+<div id="text"></div>
+
+<audio id="bupSound" src="bup.mp3"></audio>
+
+<script>
+function playBup() {
+    let sound = document.getElementById("bupSound");
+
+    let clone = sound.cloneNode();
+    clone.play();
+
+    // Always show capital Bup
+    document.getElementById("text").innerText = "Bup";
+}
+</script>
+
+</body>
+</html>
