@@ -31,16 +31,17 @@
 
 <div id="text"></div>
 
-<audio id="bupSound" src="bup.mp3"></audio>
+<audio id="bupSound" src="Bup.mp3"></audio>
 
 <script>
 function playBup() {
     let sound = document.getElementById("bupSound");
 
+    // infinite overlapping sound
     let clone = sound.cloneNode();
     clone.play();
 
-    // Always show capital Bup
+    // always show capital Bup
     document.getElementById("text").innerText = "Bup";
 }
 </script>
